@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+/.framedna-private/
+/laya/
+/.vscode/
+__pycache__/
+.pytest_cache/
+.DS_Store
+node_modules/
+dist/

@@ -1,0 +1,2 @@
+laya[vision] @ git+https://github.com/NandhaKishorM/laya.git@a105ae3e720666d8b75907ce2e77576344829718
+vegaml==0.20.8
